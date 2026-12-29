@@ -1,4 +1,4 @@
-import { Redis } from "ioredis";
+import Redis from "ioredis";
 import "dotenv/config";
 
 // Connect using your new Cloud URL

@@ -83,7 +83,7 @@ export const registerUser = async (req, res) => {
       department,
       program,
       contact_info,
-      registrationToken, // 🚨 We now require the VIP pass!
+      registrationToken,
     } = req.body;
 
     //Check if they provided the required fields AND the token
